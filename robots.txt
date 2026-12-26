@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://u-zkusebni-lipy.netlify.app/sitemap.xml
